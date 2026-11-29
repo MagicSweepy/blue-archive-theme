@@ -1,0 +1,16 @@
+{
+  "name": "@local/dsh-theme-blue-archive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Blue Archive style UI Theme for DeepSeek Harness",
+  "license": "MIT",
+  "author": "Magic_Sweepy",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "LICENSE"
+  ]
+}
